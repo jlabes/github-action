@@ -1,1 +1,1 @@
-# Exemplo: Github Action
+# Exemplo: Implementação de CI
